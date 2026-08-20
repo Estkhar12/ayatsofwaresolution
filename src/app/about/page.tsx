@@ -4,6 +4,7 @@ import React from 'react';
 import { Target, Eye, Shield, Smile, CheckCircle2 } from 'lucide-react';
 import AboutBanner from '@/components/AboutBanner';
 import WhyChooseUs from '@/components/WhyChooseUs';
+import TeamSection from '@/components/TeamSection';
 import CtaBanner from '@/components/CtaBanner';
 
 export default function AboutPage() {
@@ -16,6 +17,7 @@ export default function AboutPage() {
 
   return (
     <div className="py-12 bg-white">
+      {/* Top Header */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-3.5 py-1.5 rounded-full border border-indigo-100 inline-block mb-3">
@@ -32,6 +34,7 @@ export default function AboutPage() {
           </p>
         </div>
 
+        {/* Mission & Vision Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
           <div className="bg-slate-50 p-8 sm:p-10 rounded-3xl border border-slate-100">
             <div className="w-12 h-12 rounded-2xl bg-indigo-600 text-white flex items-center justify-center mb-6 shadow-md">
@@ -55,8 +58,10 @@ export default function AboutPage() {
         </div>
       </div>
 
+      {/* Metrics Banner */}
       <AboutBanner />
 
+      {/* Core Values */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center max-w-3xl mx-auto mb-14">
           <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-3.5 py-1.5 rounded-full border border-indigo-100 inline-block mb-3">
@@ -83,7 +88,13 @@ export default function AboutPage() {
         </div>
       </div>
 
+      {/* Meet Our Team Section */}
+      <TeamSection />
+
+      {/* Why Choose Us */}
       <WhyChooseUs />
+
+      {/* Call to Action Rocket Banner */}
       <CtaBanner />
     </div>
   );

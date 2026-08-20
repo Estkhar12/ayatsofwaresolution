@@ -22,6 +22,7 @@ export default function Footer() {
     <footer className="bg-[#070C1E] text-slate-400 pt-16 pb-12 border-t border-slate-800/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 mb-16">
+          {/* Brand Column */}
           <div className="lg:col-span-4 flex flex-col justify-between">
             <div>
               <Logo variant="dark" />
@@ -34,7 +35,9 @@ export default function Footer() {
               {[ Facebook, Linkedin, Twitter, Instagram, Youtube ].map((Icon, i) => (
                 <a
                   key={i}
-                  href="#"
+                  href="https://www.linkedin.com/company/ayat-software-solution/"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="w-9 h-9 rounded-full bg-slate-800/80 flex items-center justify-center text-slate-300 hover:text-white hover:bg-indigo-600 transition-all"
                   aria-label="Social Link"
                 >
@@ -44,19 +47,21 @@ export default function Footer() {
             </div>
           </div>
 
+          {/* Company Links */}
           <div className="lg:col-span-2">
             <h3 className="text-sm font-bold text-white tracking-wider uppercase mb-4">
               Company
             </h3>
             <ul className="space-y-2.5 text-sm">
               <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
-              <li><Link href="/about" className="hover:text-white transition-colors">Careers</Link></li>
-              <li><Link href="/about" className="hover:text-white transition-colors">Our Team</Link></li>
+              <li><Link href="/careers" className="hover:text-white transition-colors text-indigo-400 font-medium">Careers</Link></li>
+              <li><Link href="/about#team" className="hover:text-white transition-colors">Our Team</Link></li>
               <li><Link href="/blog" className="hover:text-white transition-colors">Blog</Link></li>
               <li><Link href="/contact" className="hover:text-white transition-colors">Contact Us</Link></li>
             </ul>
           </div>
 
+          {/* Services Links */}
           <div className="lg:col-span-2">
             <h3 className="text-sm font-bold text-white tracking-wider uppercase mb-4">
               Services
@@ -71,6 +76,7 @@ export default function Footer() {
             </ul>
           </div>
 
+          {/* Solutions Links */}
           <div className="lg:col-span-2">
             <h3 className="text-sm font-bold text-white tracking-wider uppercase mb-4">
               Solutions
@@ -85,6 +91,7 @@ export default function Footer() {
             </ul>
           </div>
 
+          {/* Contact & Newsletter */}
           <div className="lg:col-span-2">
             <h3 className="text-sm font-bold text-white tracking-wider uppercase mb-4">
               Contact Us
@@ -92,15 +99,15 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm mb-6">
               <li className="flex items-center gap-2 text-slate-300">
                 <Mail className="w-4 h-4 text-indigo-400 flex-shrink-0" />
-                <span className="truncate">hello@ayatsoft.com</span>
+                <span className="truncate">contact@ayatsoftware.com</span>
               </li>
               <li className="flex items-center gap-2 text-slate-300">
                 <Phone className="w-4 h-4 text-indigo-400 flex-shrink-0" />
-                <span>+91 98765 43210</span>
+                <span>+91 62027 60547</span>
               </li>
               <li className="flex items-center gap-2 text-slate-300">
                 <MapPin className="w-4 h-4 text-indigo-400 flex-shrink-0" />
-                <span>Patna, Bihar, India</span>
+                <span>Plot 695 &amp; 696, Udyog Vihar Phase V Rd, Sector 19, Gurugram, Haryana 122016</span>
               </li>
             </ul>
 
@@ -130,6 +137,7 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* Footer Bottom Bar */}
         <div className="pt-8 border-t border-slate-800/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <p>&copy; 2026 Ayat Software Solution. All Rights Reserved.</p>
           <div className="flex items-center gap-6">
