@@ -6,10 +6,10 @@ import { ArrowRight, Users, CheckCircle, ThumbsUp, Award } from 'lucide-react';
 
 export default function AboutBanner() {
   const stats = [
-    { label: 'Happy Clients', value: '150+', icon: Users, color: 'from-blue-500 to-cyan-400' },
-    { label: 'Projects Delivered', value: '250+', icon: CheckCircle, color: 'from-purple-500 to-indigo-400' },
+    { label: 'Happy Clients', value: '10+', icon: Users, color: 'from-blue-500 to-cyan-400' },
+    { label: 'Projects Delivered', value: '2+', icon: CheckCircle, color: 'from-purple-500 to-indigo-400' },
     { label: 'Client Satisfaction', value: '98%', icon: ThumbsUp, color: 'from-emerald-400 to-teal-500' },
-    { label: 'Years Experience', value: '5+', icon: Award, color: 'from-amber-400 to-orange-500' },
+    { label: 'Years Experience', value: '2+', icon: Award, color: 'from-amber-400 to-orange-500' },
   ];
 
   return (

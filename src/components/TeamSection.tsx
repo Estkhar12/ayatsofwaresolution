@@ -24,7 +24,7 @@ export const teamMembers: TeamMember[] = [
     name: 'Estkhar Ansari',
     role: 'Founder & CEO / Chief Architect',
     department: 'Leadership',
-    image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8w1DIOw88Bj9x1kNLWC_GJRnM8wb4Fn2jXeRPVHMF4A&s=10',
+    image: '/images/team/estkhar.png',
     socials: {
       linkedin: 'https://linkedin.com/estkhar-ansari',
       github: 'https://github.com/estkhar12',
@@ -37,7 +37,7 @@ export const teamMembers: TeamMember[] = [
     name: 'Ayesha Rahman',
     role: 'Chief Technology Officer (CTO)',
     department: 'Leadership',
-    image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&auto=format&fit=crop&q=80',
+    image: '/images/team/ayesha-rahman.svg',
     socials: {
       linkedin: 'https://linkedin.com',
       github: 'https://github.com',
@@ -50,7 +50,7 @@ export const teamMembers: TeamMember[] = [
     name: 'Zaid Khan',
     role: 'Head of Product & UI/UX Design',
     department: 'Design',
-    image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80',
+    image: '/images/team/zaid-khan.svg',
     socials: {
       linkedin: 'https://linkedin.com',
       twitter: 'https://twitter.com',
@@ -63,7 +63,7 @@ export const teamMembers: TeamMember[] = [
     name: 'Neha Sharma',
     role: 'Lead Full-Stack & Mobile Engineer',
     department: 'Engineering',
-    image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&auto=format&fit=crop&q=80',
+    image: '/images/team/neha-sharma.svg',
     socials: {
       linkedin: 'https://linkedin.com',
       github: 'https://github.com',
@@ -76,7 +76,7 @@ export const teamMembers: TeamMember[] = [
     name: 'Farhan Ali',
     role: 'Principal Cloud & DevOps Architect',
     department: 'Cloud & QA',
-    image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&auto=format&fit=crop&q=80',
+    image: '/images/team/farhan-ali.svg',
     socials: {
       linkedin: 'https://linkedin.com',
       github: 'https://github.com',
@@ -89,7 +89,7 @@ export const teamMembers: TeamMember[] = [
     name: 'Priya Patel',
     role: 'Lead Security & QA Automation',
     department: 'Cloud & QA',
-    image: 'https://images.unsplash.com/photo-1534751516642-a171edd2521d?w=400&auto=format&fit=crop&q=80',
+    image: '/images/team/priya-patel.svg',
     socials: {
       linkedin: 'https://linkedin.com',
       github: 'https://github.com',
@@ -152,7 +152,7 @@ export default function TeamSection() {
 
               {/* Medium Size Avatar with Ring & Live Status Dot */}
               <div className="relative mb-4">
-                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden ring-4 ring-indigo-50/80 shadow-md group-hover:scale-105 transition-transform duration-300 bg-slate-100">
+                <div className="w-40 h-40 sm:w-46 sm:h-46 rounded-2xl overflow-hidden ring-4 ring-indigo-50/80 shadow-md group-hover:scale-105 transition-transform duration-300 bg-slate-100">
                   <img
                     src={member.image}
                     alt={member.name}

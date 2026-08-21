@@ -74,8 +74,8 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <div className="text-xs text-slate-400 font-semibold uppercase">Email Us</div>
-                    <a href="mailto:hello@ayatsoft.com" className="text-sm font-bold text-white hover:text-cyan-300 transition-colors">
-                      hello@ayatsoft.com
+                    <a href="mailto:estkharansariadp@gmail.com" className="text-sm font-bold text-white hover:text-cyan-300 transition-colors">
+                      contact@ayatsoft.com
                     </a>
                   </div>
                 </div>
@@ -87,7 +87,7 @@ export default function ContactPage() {
                   <div>
                     <div className="text-xs text-slate-400 font-semibold uppercase">Call Us</div>
                     <a href="tel:+919876543210" className="text-sm font-bold text-white hover:text-cyan-300 transition-colors">
-                      +91 98765 43210
+                      +91 6202760547
                     </a>
                   </div>
                 </div>
@@ -99,7 +99,7 @@ export default function ContactPage() {
                   <div>
                     <div className="text-xs text-slate-400 font-semibold uppercase">Headquarters</div>
                     <div className="text-sm font-bold text-white">
-                      Patna, Bihar, India
+                    Plot 695 & 696, Udyog Vihar Phase V Rd, Sector 19, Gurugram, Haryana 122016
                     </div>
                   </div>
                 </div>

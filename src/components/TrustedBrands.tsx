@@ -6,11 +6,11 @@ export default function TrustedBrands() {
   const brands = [
     { name: 'Google', symbol: 'G', color: 'text-[#4285F4]' },
     { name: 'Microsoft', symbol: 'MSFT', color: 'text-[#00A4EF]' },
-    { name: 'AWS', symbol: 'AWS', color: 'text-[#FF9900]' },
-    { name: 'Adobe', symbol: 'Adobe', color: 'text-[#FF0000]' },
-    { name: 'TATA', symbol: 'TATA', color: 'text-[#00529C]' },
-    { name: 'Airtel', symbol: 'airtel', color: 'text-[#E40000]' },
-    { name: 'Infosys', symbol: 'Infosys', color: 'text-[#007CC3]' },
+    // { name: 'AWS', symbol: 'AWS', color: 'text-[#FF9900]' },
+    // { name: 'Adobe', symbol: 'Adobe', color: 'text-[#FF0000]' },
+    // { name: 'TATA', symbol: 'TATA', color: 'text-[#00529C]' },
+    // { name: 'Airtel', symbol: 'airtel', color: 'text-[#E40000]' },
+    // { name: 'Infosys', symbol: 'Infosys', color: 'text-[#007CC3]' },
     { name: 'Deloitte.', symbol: 'Deloitte.', color: 'text-[#86BC25]' },
   ];
 

@@ -12,7 +12,7 @@ export default function TestimonialsSection() {
       quote: '"Ayat Software Solution transformed our idea into a powerful platform. Their team is highly professional and responsive."',
       author: 'Rohit Sharma',
       role: 'CEO, FinServe',
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
+      // avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
       rating: 5,
     },
     {
@@ -20,7 +20,7 @@ export default function TestimonialsSection() {
       quote: '"Great experience working with Ayat team. They delivered our project on time with excellent quality and support."',
       author: 'Anita Verma',
       role: 'Product Manager, HealthPlus',
-      avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
+      // avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80',
       rating: 5,
     },
     {
@@ -28,7 +28,7 @@ export default function TestimonialsSection() {
       quote: '"Their attention to detail and technical expertise exceeded our expectations. Highly recommended!"',
       author: 'Vikram Singh',
       role: 'CTO, FitWave',
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
+      // avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80',
       rating: 5,
     },
   ];

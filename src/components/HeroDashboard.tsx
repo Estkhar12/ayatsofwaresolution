@@ -57,7 +57,7 @@ export default function HeroDashboard() {
                   <span>Total Revenue</span>
                   <DollarSign className="w-3.5 h-3.5 text-cyan-400" />
                 </div>
-                <div className="text-lg sm:text-xl font-extrabold text-white mt-1">$ 124,592</div>
+                <div className="text-lg sm:text-xl font-extrabold text-white mt-1">$ 124</div>
                 <div className="text-[10px] font-bold text-emerald-400 flex items-center gap-0.5 mt-1">
                   <TrendingUp className="w-3 h-3" />
                   +18.4% this mo.
@@ -69,7 +69,7 @@ export default function HeroDashboard() {
                   <span>Active Projects</span>
                   <CheckCircle2 className="w-3.5 h-3.5 text-indigo-400" />
                 </div>
-                <div className="text-lg sm:text-xl font-extrabold text-white mt-1">48 Live</div>
+                <div className="text-lg sm:text-xl font-extrabold text-white mt-1">4 Live</div>
                 <div className="text-[10px] font-bold text-cyan-400 mt-1">
                   12 in sprint 4
                 </div>
@@ -153,6 +153,7 @@ export default function HeroDashboard() {
           </div>
         </div>
       </div>
+
     </div>
   );
 }
