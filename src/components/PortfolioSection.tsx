@@ -34,28 +34,19 @@ export const portfolioProjects = [
   },
   {
     id: 'healthplus',
-    title: 'HealthPlus ? Mobile App',
+    title: 'Ecommerce Platform',
     category: 'Mobile Apps',
     categoryTag: 'Mobile Application',
     tagColor: 'bg-purple-50 text-purple-700 border-purple-100',
     renderPreview: () => (
-      <div className="w-full h-44 bg-[#581C87] rounded-xl p-3 flex items-center justify-center gap-2 overflow-hidden">
-        <div className="w-20 h-36 bg-white rounded-lg shadow-lg p-1.5 flex flex-col justify-between transform -rotate-6 scale-90">
-          <div className="w-6 h-6 rounded-full bg-purple-600 mx-auto flex items-center justify-center text-white text-[8px] font-bold">+</div>
-          <div className="text-[7px] text-center font-bold text-slate-800">Dr. Sarah</div>
-          <div className="w-full h-1 bg-emerald-400 rounded-full" />
-        </div>
-        <div className="w-24 h-40 bg-white rounded-xl shadow-xl p-2 flex flex-col justify-between border-2 border-purple-300 z-10">
-          <div className="text-[8px] font-extrabold text-purple-900">HealthPlus</div>
-          <div className="text-[10px] font-bold text-slate-800">Appointments</div>
-          <div className="bg-purple-50 p-1 rounded text-[7px] text-purple-700 font-semibold">10:30 AM ? OK</div>
-          <div className="w-full py-1 bg-purple-600 text-white text-center rounded text-[7px] font-bold">Book Care</div>
-        </div>
-        <div className="w-20 h-36 bg-white rounded-lg shadow-lg p-1.5 flex flex-col justify-between transform rotate-6 scale-90">
-          <div className="text-[7px] font-bold text-slate-700">Vitals</div>
-          <div className="text-[10px] font-extrabold text-rose-500">72 bpm</div>
-          <div className="h-4 w-full bg-rose-50 rounded flex items-center justify-center text-[6px] text-rose-600">Normal</div>
-        </div>
+      <div className="w-full h-44 rounded-xl overflow-hidden">
+        <a href="/case-studies" aria-label="View HealthPlus case study">
+          <img
+            src="/images/team/nepal.png"
+            alt="Healthcare professional using a mobile application"
+            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+        </a>
       </div>
     )
   },
