@@ -6,6 +6,9 @@ import Footer from '@/components/Footer';
 export const metadata: Metadata = {
   title: 'Ayat Software Solution | Smart Software Solutions for a Better Tomorrow',
   description: 'We help businesses transform ideas into powerful digital solutions with modern technologies and exceptional design. Web Development, Mobile Apps, AI/ML, and Cloud Solutions.',
+  icons: {
+    icon: '/favicon.svg',
+  },  
 };
 
 export default function RootLayout({

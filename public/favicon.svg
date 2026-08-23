@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Ayat Software Solution square favicon">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="440" x2="440" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#071A35"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="grad" x1="125" y1="390" x2="390" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00C2FF"/>
+      <stop offset="0.52" stop-color="#536DFE"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+
+  <!-- Abstract A -->
+  <path d="M255 92 112 400h75l68-150 38 83h-70l-31 67h209L255 92Z" fill="url(#grad)"/>
+  <path d="M256 190 220 270h72l-36-80Z" fill="#ffffff"/>
+
+  <!-- Digital pixel accents -->
+  <rect x="364" y="116" width="48" height="48" rx="12" fill="#00C2FF"/>
+  <rect x="395" y="180" width="32" height="32" rx="8" fill="#536DFE"/>
+</svg>

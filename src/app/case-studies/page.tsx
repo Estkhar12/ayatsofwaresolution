@@ -20,8 +20,10 @@ export default function CaseStudiesPage() {
         { label: 'Daily Active Volume', value: '$980M+' },
         { label: 'User Satisfaction', value: '99.2%' },
       ],
+      button: 'Website',
       techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'WebSockets', 'Node.js', 'Redis'],
     },
+
     {
       id: 'healthplus',
       title: 'HealthPlus ? Telehealth Mobile Application',
@@ -123,7 +125,17 @@ export default function CaseStudiesPage() {
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{item.solution}</p>
                 </div>
               </div>
-
+              { item.button && (
+                 <div className="flex-shrink-0">
+              <Link
+                href="https://schoolyst.in/"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-bold text-white bg-[#3B82F6] hover:bg-blue-800 shadow-xl transition-all duration-200 transform hover:scale-105"
+              >
+                <span>{item.button}</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+           )} 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-slate-200">
                 {item.stats.map((stat, si) => (
                   <div key={si} className="bg-white/80 p-4 rounded-xl text-center border border-slate-100">
