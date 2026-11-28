@@ -10,7 +10,7 @@ export default function ContactPage() {
     phone: '',
     company: '',
     service: 'Web Development',
-    budget: '$15k - $50k',
+    budget: '₹15k - ₹50k',
     message: '',
   });
 
@@ -74,8 +74,8 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <div className="text-xs text-slate-400 font-semibold uppercase">Email Us</div>
-                    <a href="mailto:estkharansariadp@gmail.com" className="text-sm font-bold text-white hover:text-cyan-300 transition-colors">
-                      contact@ayatsoft.com
+                    <a href="mailto:ayatsoftware1@gmail.com" className="text-sm font-bold text-white hover:text-cyan-300 transition-colors">
+                      ayatsoftware1@gmail.com
                     </a>
                   </div>
                 </div>
@@ -111,7 +111,7 @@ export default function ContactPage() {
                   <div>
                     <div className="text-xs text-slate-400 font-semibold uppercase">Working Hours</div>
                     <div className="text-sm font-bold text-white">
-                      Mon ? Sat: 9:00 AM ? 7:00 PM IST
+                      Mon - Fri: 9:00 AM - 7:00 PM IST
                     </div>
                   </div>
                 </div>
@@ -142,7 +142,7 @@ export default function ContactPage() {
                 <button
                   onClick={() => {
                     setSubmitted(false);
-                    setFormData({ name: '', email: '', phone: '', company: '', service: 'Web Development', budget: '$15k - $50k', message: '' });
+                    setFormData({ name: '', email: '', phone: '', company: '', service: 'Web Development', budget: '₹15k - ₹50k', message: '' });
                   }}
                   className="px-6 py-2.5 rounded-full text-xs font-bold text-white bg-[#5538EE] hover:bg-[#472cdb]"
                 >
@@ -236,10 +236,10 @@ export default function ContactPage() {
                       onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
                       className="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-indigo-500 focus:bg-white"
                     >
-                      <option>&lt; $10,000</option>
-                      <option>$10,000 ? $25,000</option>
-                      <option>$25,000 ? $50,000</option>
-                      <option>$50,000 ? $100,000+</option>
+                      <option>&lt; ₹10,000</option>
+                      <option>₹10,000 - ₹25,000</option>
+                      <option>₹25,000 - ₹50,000</option>
+                      <option>₹50,000 - ₹100,000+</option>
                     </select>
                   </div>
                 </div>

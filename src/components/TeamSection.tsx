@@ -26,7 +26,7 @@ export const teamMembers: TeamMember[] = [
     department: 'Leadership',
     image: '/images/team/estkhar.png',
     socials: {
-      linkedin: 'https://linkedin.com/estkhar-ansari',
+      linkedin: 'https://www.linkedin.com/in/estkhar-ansari/',
       github: 'https://github.com/estkhar12',
       twitter: 'https://twitter.com',
       email: 'mailto:estkhar@ayatsoft.com',

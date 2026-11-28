@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import AiChatBot from '@/components/AiChatBot';
 
 export const metadata: Metadata = {
   title: 'Ayat Software Solution | Smart Software Solutions for a Better Tomorrow',
@@ -22,6 +23,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />
+        <AiChatBot />
       </body>
     </html>
   );
